@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Про нас</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: #FEA1CA;
+    text-align: center;
+}
+
+header {
+    background-color: #F53589;
+    color: white;
+    padding: 20px;
+}
+h1{
+    font-family: poppins;
+}
+ul{
+margin: 0;
+padding: 0;
+}
+ul li{
+    list-style: none;}
+a{
+text-decoration: none;}
+nav{
+background-color:#FEA1CA;
+border-color: black;
+min-height: 54px;
+ }
+ nav li{
+    float: left;
+    width: 100px;
+ }
+ nav a{
+    display: block;
+    line-height: 4em;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+ }
+ nav li a:hover{
+    color: #F53589;
+    background-color:#eddae1;
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    width: 500px;
+    margin:40px;
+}
+h2{
+    text-align:center;
+}
+label{
+    margin-bottom: 5px;
+    display: block;
+    margin-top:15px;
+    margin-bottom:5px;
+}
+textarea{
+    height:110px;
+    width:520px;
+}
+input, select{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button{
+    padding: 10px;
+    background: white;
+    border: none;
+    border-radius: 5px;
+    color: black;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background: #F53589;
+}
+.info{
+    align-items: flex-start;
+    flex-direction: column;
+    display: flex;
+}
+.info h1, .info h2, .info p{
+    margin: 4px 0;
+}
+footer {
+    font-family: poppins;
+    background-color: #F53589;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="about.html">Про нас</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+        </ul>
+    </nav>
+    <h1>Про нас</h1>
+    <p>Маєте запитання або хочете дізнатися більше про наших улюбленців? Напишіть нам - ми вам з радістю допоможемо та відповімо найближчним часом.</p>
+</header>
+<div class="contact-form">
+ <form>
+    <h2>Зворотний звязок</h2>
+<label for="firstName">Імя:</label>
+<input type="text" id="firstName" placeholder="Ваше імя">
+<label for="email">Електронна пошта:</label>
+<input type="email" id="email" placeholder="example@email.com">
+
+<label>Повідомлення:</label>
+<textarea id="textarea" placeholder="Введіть ваше повідомлення тут..."></textarea>
+
+<button type="sumbit">Відправити</button>
+</form>
+</div>
+<div class="info">
+<h1>Часті запитання</h1>
+<h2>♥ Чи можна познайомитисяз тваринами особисто?</h2>
+<p>Так, у години роботи притулку.</p>
+<h2>♥ Чи можна допомогти притулку?</h2>
+<p>Звісно, ми завжди раді підтримці та допомозі нашим мешканцям.</p>
+</div>
+<footer>
+    <h2>Paws Heaven - місце, де починається нова дружба🐾</h2>
+    <p>2026</p>
+</footer>
+
+</body>
+</html>
